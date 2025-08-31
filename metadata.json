@@ -1,0 +1,8 @@
+{
+  "name": "Capital Rental Cars",
+  "description": "A premium car rental service in Abu Dhabi, offering a seamless booking experience from KYC verification to smart-lock vehicle handover.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "prompt": ""
+}
